@@ -1,7 +1,12 @@
 [Open State](https://github.com/OpenFuturePlatform/open-state/wiki) provides solution for tracking wallets. 
+Utilizing this mechanism you can receive notifications on your endpoint, see your transactions full history 
+and gain many other goodies.
 
-To start OPEN State tracking wallets, OPEN API sends PUT request to /api/wallets  
-with body
+Open api in this context is the middleware handler from third party requests (SDK, web ui). Both Open Api and 
+Open State shares common security management. That means .
+
+To start Open State tracking wallets, Open Api sends _PUT_ request to _/api/wallets_ endpoint
+with json body
 ```json
 {
     "address":"0x9d86b1b2554ec410eccffbf111a6994910111340",
@@ -10,5 +15,6 @@ with body
 }
 ```
 
+See below general architecture of OPEN State integration:
 
 [[/images/state_integration.png]]
