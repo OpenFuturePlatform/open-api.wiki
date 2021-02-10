@@ -1,6 +1,6 @@
 ## Open State integration
 
-OPEN State provides solution for tracking wallets. 
+[Open State](https://github.com/OpenFuturePlatform/open-state/wiki) provides solution for tracking wallets. 
 
 To start OPEN State tracking wallets, OPEN API sends PUT request to /api/wallets  
 with body
