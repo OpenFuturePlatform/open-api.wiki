@@ -1,13 +1,1 @@
-## Open State integration
-
-OPEN State provides solution for tracking wallets. 
-
-To start OPEN State tracking wallets, OPEN API sends PUT request to /api/wallets  
-with body
-```json
-{
-    "address":"0x9d86b1b2554ec410eccffbf111a6994910111340",
-    "webhhook":"https://www.openfuture.io/notification",
-    "blockchain":"EthereumBlockchain"
-}
-```
+OPEN api
