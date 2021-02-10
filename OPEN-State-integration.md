@@ -1,6 +1,6 @@
 [Open State](https://github.com/OpenFuturePlatform/open-state/wiki) provides solution for tracking wallets. 
 Utilizing this mechanism you can receive notifications on your endpoint, see your transactions full history 
-and gain many other goodies.
+and gain many other advantages.
 
 Open api in this context is the middleware handler from third party requests (SDK, web ui). Both Open Api and 
 Open State shares common security management. That means .
