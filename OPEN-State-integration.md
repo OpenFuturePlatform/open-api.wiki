@@ -25,6 +25,6 @@ It returns with body id attribute added
 }
 ```
 
-See below general architecture of OPEN State integration:
+See below general architecture of Open State integration:
 
 [[/images/state_integration.png]]
