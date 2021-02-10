@@ -3,7 +3,8 @@ Utilizing this mechanism you can receive notifications on your endpoint, see you
 and gain many other advantages.
 
 Open api in this context is the middleware handler from third party requests (SDK, web ui). Both Open Api and 
-Open State shares common security management. That means .
+Open State shares common security management. That means with credentials to Open Api you can access Open State also. On technical point 
+there will be no unnessary authentications between this two services.
 
 To start Open State tracking wallets, Open Api sends _PUT_ request to _/api/wallets_ endpoint
 with json body
