@@ -14,6 +14,15 @@ with json body
     "blockchain":"EthereumBlockchain"
 }
 ```
+It returns with body id attribute added
+```json
+{
+    "id":"efgGSSopqrstuvwxyzABCD",
+    "address":"0x9d86b1b2554ec410eccffbf111a6994910111340",
+    "webhhook":"https://www.openfuture.io/notification",
+    "blockchain":"EthereumBlockchain"
+}
+```
 
 See below general architecture of OPEN State integration:
 
