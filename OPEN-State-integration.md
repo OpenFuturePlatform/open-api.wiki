@@ -45,6 +45,13 @@ It returns with updated body
 }
 ```
 
+Definitions of the attributes in json content above:
+
+- `id` 
+- `address`
+- `webhook`
+- `blockchain`
+
 See below general architecture of Open State integration:
 
 [[/images/state_integration.png]]
