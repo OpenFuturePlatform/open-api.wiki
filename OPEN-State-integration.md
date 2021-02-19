@@ -23,6 +23,26 @@ It returns with body id attribute added
     "webhhook":"https://www.openfuture.io/notification",
     "blockchain":"EthereumBlockchain"
 }
+
+```
+To update wallet information in Open State, Open Api sends _POST_ request to _/api/wallets/{id}_ endpoint
+with json content. Where id parameter is the id of wallet in Open State
+
+```json
+{
+    "webhhook":"https://www.openfuture.io/notification",
+}
+```
+
+It returns with updated body
+
+```json
+{
+    "id":"efgGSSopqrstuvwxyzABCD",
+    "address":"0x9d86b1b2554ec410eccffbf111a6994910111340",
+    "webhhook":"https://www.openfuture.io/notification",
+    "blockchain":"EthereumBlockchain"
+}
 ```
 
 See below general architecture of Open State integration:
