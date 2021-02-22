@@ -4,7 +4,7 @@ and gain many other advantages.
 
 Open API in this context is the middleware handler from third party requests (SDK, web ui). Both Open API and 
 Open State shares common security management. That means with credentials to Open API you can access Open State as well. 
-On technical point there will be no unnecessary authentications between this two services.
+This solution solves problem with unnecessary authorizations between services.
 
 Definitions of the attributes in json content below:
 
@@ -38,7 +38,7 @@ with json content. Where id parameter is the id of wallet in Open State.
 
 ```json
 {
-    "webhhook":"https://www.openfuture.io/notification",
+    "webhhook":"https://www.openfuture.io/notification"
 }
 ```
 
