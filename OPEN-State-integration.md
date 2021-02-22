@@ -2,9 +2,9 @@
 Utilizing this mechanism you can receive notifications on your endpoint, see your transactions full history 
 and gain many other advantages.
 
-Open api in this context is the middleware handler from third party requests (SDK, web ui). Both Open Api and 
-Open State shares common security management. That means with credentials to Open Api you can access Open State also. On technical point 
-there will be no unnessary authentications between this two services.
+Open API in this context is the middleware handler from third party requests (SDK, web ui). Both Open API and 
+Open State shares common security management. That means with credentials to Open API you can access Open State as well. 
+On technical point there will be no unnecessary authentications between this two services.
 
 Definitions of the attributes in json content below:
 
@@ -13,7 +13,7 @@ Definitions of the attributes in json content below:
 - `webhook` - Valid HTTP url to where notification needs to be sent by Open State
 - `blockchain` - Constant text specified by Open State to represent and define blockchain type
 
-To start Open State tracking wallets, Open Api sends _PUT_ request to _/api/wallets_ endpoint
+To start Open State tracking wallets, Open API sends _PUT_ request to _/api/wallets_ endpoint
 with json body
 
 ```json
@@ -33,8 +33,8 @@ It returns with body id attribute added
 }
 
 ```
-To update wallet information in Open State, Open Api sends _POST_ request to _/api/wallets/{id}_ endpoint
-with json content. Where id parameter is the id of wallet in Open State
+To update wallet information in Open State, Open API sends _POST_ request to _/api/wallets/{id}_ endpoint
+with json content. Where id parameter is the id of wallet in Open State.
 
 ```json
 {
