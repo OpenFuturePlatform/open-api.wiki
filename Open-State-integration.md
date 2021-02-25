@@ -2,9 +2,7 @@
 Utilizing this mechanism you can receive notifications on your endpoint, see your transactions full history 
 and gain many other advantages.
 
-Open API in this context is the middleware handler from third party requests (SDK, web ui). Both Open API and 
-Open State shares common security management. That means with credentials to Open API you can access Open State as well. 
-This solution solves problem with unnecessary authorizations between services.
+Open API in this context is the middleware handler from third party requests (SDK, web ui). All requests pass through Open API as Open State is secured with firewall in our servers, meaning only Open API has access to it.
 
 Definitions of the attributes in json content below:
 
